@@ -1,0 +1,11 @@
+name: mpi_env
+channels:
+  - defaults
+dependencies:
+  - python=3.10
+  - mpi4py
+  - pandas
+  - pyarrow
+  - fastparquet
+  - numpy
+  - openmpi
